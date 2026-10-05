@@ -38,5 +38,3 @@ Welcome to the LightSpeed documentation wiki - synced from the [source repo](htt
 |----------|-------------|
 | [Glossary](glossary) | Terminology definitions |
 | [Privacy](privacy) | Privacy policy and telemetry |
-
-PROBE-MARKER-2nd

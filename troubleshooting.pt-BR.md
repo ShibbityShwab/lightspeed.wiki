@@ -1,5 +1,8 @@
 # Solução de problemas
 
+> [!WARNING]
+> Tradução assistida por máquina, não revisada por um falante nativo. A [versão em inglês](troubleshooting) é a autoritativa.
+
 ---
 
 ## Diagnóstico rápido
